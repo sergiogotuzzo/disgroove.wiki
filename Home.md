@@ -1,10 +1,10 @@
 # disgroove
 
-An NPM package to interact with the Discord API
+A module to interface with Discord
 
 ## Installation
 
-[**Node.js**](https://nodejs.org) v16 or higher required
+[**Node.js**](https://nodejs.org) v18 or higher required
 
 ```
 npm install disgroove
@@ -35,7 +35,7 @@ client.on("ready", async () => {
     description: "Responds with Pong! 🏓",
   }); // Create a global application command named "ping"
 
-  client.updatePresence({
+  client.setPresence({
     activity: {
       name: "/ping",
       type: ActivityType.Watching,
