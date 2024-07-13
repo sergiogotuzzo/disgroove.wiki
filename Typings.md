@@ -27,7 +27,7 @@
 |roleConnectionsVerificationURL?|string|
 |tags?|Array of strings|
 |installParams?|[Install Params object](#install-params-object)|
-|integrationTypesConfig?|Object with keys of [Application Integration Types]() and values of [Application Integration Type Configuration object](#application-integration-type-configuration-object)|
+|integrationTypesConfig?|Object with keys of [Application Integration Types enum](#application-integration-types-enum) and values of [Application Integration Type Configuration object](#application-integration-type-configuration-object)|
 |customInstallURL?|string|
 
 ## [Application Integration Type Configuration object](https://github.com/XenKys/disgroove/blob/dev/lib/types/application.ts#L87)
@@ -40,6 +40,12 @@
 |-|-|
 |scopes|Array of [OAuth2 scopes]()|
 |permissions|string|
+
+## [Application Integration Types enum](https://github.com/XenKys/disgroove/blob/dev/lib/constants.ts#L151)
+|Name|Value|
+|-|-|
+|GuildInstall|0|
+|UserInstall|1|
 
 ## [Application Flags enum](https://github.com/XenKys/disgroove/blob/dev/lib/constants.ts#L157)
 |Name|Value|
