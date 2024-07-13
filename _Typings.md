@@ -1,1 +1,0 @@
-disgroove covers 100% of the official documentation of the Discord API.
