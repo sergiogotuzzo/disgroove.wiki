@@ -44,7 +44,7 @@
 |oldValue|any|true|false|
 |key|string|false|false|
 
-## [Audit Log Events](https://github.com/XenKys/disgroove/blob/dev/lib/constants.ts#L183)
+## [Audit Log Events enum](https://github.com/XenKys/disgroove/blob/dev/lib/constants.ts#L183)
 |Name|Value|
 |-|-|
 |GuildUpdate|1|
