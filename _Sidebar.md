@@ -1,1 +1,1 @@
-# Typings
+- Applicaitons
