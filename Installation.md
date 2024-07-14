@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 - [**Node.js v18**](https://nodejs.org) or newer
