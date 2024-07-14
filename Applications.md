@@ -3,7 +3,7 @@
 |-|-|-|-|
 |id|snowflake|false|false|
 |name|string|false|false|
-|icon|?string|false|true|
+|icon|string|false|true|
 |description|string|false|false|
 |rpcOrigins|Array of strings|true|false|
 |botPublic|boolean|false|false|
