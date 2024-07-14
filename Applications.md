@@ -1,5 +1,3 @@
-# [Applications](https://discord.com/developers/docs/resources/application)
-
 ## [Application object](https://github.com/XenKys/disgroove/blob/dev/lib/types/application.ts#L55)
 |Key|Value|
 |-|-|
